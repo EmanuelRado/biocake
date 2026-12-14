@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioCake · Ediția de Crăciun (prototip)</title>
+    <meta name="description" content="Prototip: ediție limitată de Crăciun BioCake. Cozonac, tartă și fursecuri, comandă pe WhatsApp, plată la livrare.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#FC6D9F">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=DM+Serif+Display:ital@0;1&display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="proto-bar">
+        <p><strong>Prototip pentru discuție.</strong> Prețurile, ilustrațiile și numărul de WhatsApp nu sunt finale. Nu e site-ul biocake.ro.</p>
+    </div>
+
+    <div class="snow" aria-hidden="true">
+        <span style="--x:6%;--d:16s;--delay:-2s;--s:5px"></span>
+        <span style="--x:14%;--d:19s;--delay:-8s;--s:3px"></span>
+        <span style="--x:22%;--d:14s;--delay:-4s;--s:4px"></span>
+        <span class="flake" style="--x:31%;--d:21s;--delay:-11s;--s:12px"></span>
+        <span style="--x:39%;--d:17s;--delay:-6s;--s:3px"></span>
+        <span style="--x:48%;--d:15s;--delay:-1s;--s:6px"></span>
+        <span class="flake" style="--x:57%;--d:22s;--delay:-9s;--s:14px"></span>
+        <span style="--x:66%;--d:18s;--delay:-13s;--s:4px"></span>
+        <span style="--x:74%;--d:13s;--delay:-5s;--s:3px"></span>
+        <span class="flake" style="--x:82%;--d:20s;--delay:-7s;--s:11px"></span>
+        <span style="--x:90%;--d:16s;--delay:-3s;--s:5px"></span>
+        <span style="--x:96%;--d:23s;--delay:-15s;--s:3px"></span>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#acasa" class="logo-link">
+                <img src="images/logo.png" alt="BioCake" width="168" height="48">
+            </a>
+            <nav class="nav" id="nav" aria-label="Navigare">
+                <a href="#meniu">Meniu</a>
+                <a href="#comanda">Cum comanzi</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="btn-cta header-cta" href="#meniu" data-wa="Bună! Vreau să comand din ediția de Crăciun BioCake.">Comandă</a>
+            <button type="button" class="hamburger" id="menu-btn" aria-expanded="false" aria-controls="nav">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span class="sr-only">Meniu</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="acasa">
+        <section class="hero">
+            <svg class="ornament ornament-left" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M32 4l4.2 12.2L48 20l-11.8 3.8L32 36l-4.2-12.2L16 20l11.8-3.8L32 4zM12 36l2.4 6.8L21 45l-6.6 2.2L12 54l-2.4-6.8L3 45l6.6-2.2L12 36zM52 34l2 5.6 5.6 1.8-5.6 1.8L52 49l-2-5.8-5.6-1.8 5.6-1.8L52 34z"/>
+            </svg>
+            <svg class="ornament ornament-right" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M32 6l3.6 10.4L46 20l-10.4 3.6L32 34l-3.6-10.4L18 20l10.4-3.6L32 6zM50 40l1.8 5 5 1.6-5 1.8L50 54l-1.8-5.6-5-1.8 5-1.6L50 40z"/>
+            </svg>
+            <div class="blob blob-pink" aria-hidden="true"></div>
+            <div class="blob blob-gold" aria-hidden="true"></div>
+
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.2 6.6H21l-5.4 4 2.1 6.6L12 15.8 6.3 19.2 8.4 12.6 3 8.6h6.8L12 2z"/></svg>
+                        Ediție limitată · până pe 20 decembrie
+                    </p>
+                    <h1>Masa de Crăciun, fără zahăr <em>rafinat</em></h1>
+                    <p class="lede">Trei deserturi de sărbători, făcute la comandă: cozonac, tartă și o cutie de fursecuri. Le ceri pe WhatsApp și le plătești la livrare.</p>
+                    <div class="hero-actions">
+                        <a class="btn-cta btn-cta-large" href="#meniu">Vezi ediția de iarnă</a>
+                        <a class="btn-secondary" href="#comanda">Cum funcționează</a>
+                    </div>
+                    <ul class="trust">
+                        <li><strong>20 dec</strong><span>ultima zi de comandă</span></li>
+                        <li><strong>22–24</strong><span>livrare de Crăciun</span></li>
+                        <li><strong>București</strong><span>și Ilfov</span></li>
+                    </ul>
+                </div>
+
+                <div class="hero-plate">
+                    <div class="plate-card">
+                        <svg viewBox="0 0 360 280" role="img" aria-label="Ilustrație de cozonac, prototip">
+                            <rect width="360" height="280" rx="28" fill="#FBF3DE"/>
+                            <ellipse cx="180" cy="214" rx="118" ry="16" fill="#E7D7C4"/>
+                            <path d="M78 168c18-46 48-62 78-62 8 0 14 8 22 8s16-10 28-8c34 4 62 36 74 62 6 14-8 28-28 26-16-2-22-16-36-16s-18 14-34 14-24-16-40-14c-18 2-28 18-42 16-22-2-30-16-22-26z" fill="#C4A484"/>
+                            <path d="M92 162c16-34 40-48 66-48 10 2 16 12 26 12 12 0 16-12 30-10 28 4 52 30 60 50" fill="none" stroke="#F5E6D0" stroke-width="10" stroke-linecap="round"/>
+                            <path d="M110 150c8 16 22 22 36 18M168 138c6 18 20 24 34 16M214 146c10 14 24 16 36 8" fill="none" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+                            <circle cx="248" cy="78" r="22" fill="#FEE8F1"/>
+                            <path d="M248 66l2.2 6.4H257l-5.2 3.8 2 6.4-5.8-4.2-5.8 4.2 2-6.4-5.2-3.8h6.8L248 66z" fill="#C9A84C"/>
+                        </svg>
+                        <p class="plate-note">Ilustrație de prototip, nu fotografie de produs</p>
+                    </div>
+                    <p class="float-pill float-pill-top">Fără zahăr rafinat</p>
+                    <p class="float-pill float-pill-bottom">Cozonac · nucă și cacao</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu" id="meniu">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow eyebrow-gold">Trei produse, apoi se închide</p>
+                    <h2>Ediția de iarnă</h2>
+                    <p>Rețetele de mai jos sunt exemple, ca să alegem împreună direcția. După 20 decembrie nu mai sunt în meniu.</p>
+                </div>
+                <div class="product-grid">
+                    <article class="product">
+                        <div class="product-art" aria-hidden="true">
+                            <svg viewBox="0 0 320 180">
+                                <rect width="320" height="180" fill="#FBF3DE"/>
+                                <ellipse cx="160" cy="142" rx="96" ry="12" fill="#E7D7C4"/>
+                                <path d="M70 118c16-40 42-54 70-54 8 0 12 8 20 8s14-10 24-8c30 4 54 32 64 54 4 12-8 24-24 22-14-2-18-14-32-14s-16 12-30 12-22-14-36-12c-16 2-24 16-36 14-18-2-26-14-20-22z" fill="#C4A484"/>
+                                <path d="M86 112c12-28 34-40 56-40 8 2 14 10 22 10 10 0 14-10 26-8 24 4 44 26 52 42" fill="none" stroke="#F6E7D4" stroke-width="8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="product-body">
+                            <p class="tag">Cozonac</p>
+                            <h3>Cozonac cu nucă și cacao</h3>
+                            <p>Aluat dospit, umplutură de nucă și cacao. Îndulcit cu zahăr brut, nu cu zahăr alb.</p>
+                            <p class="meta">aproximativ 900 g · un cozonac întreg</p>
+                            <div class="product-foot">
+                                <p class="price">96 <span>RON</span></p>
+                                <a class="btn-cta" href="#meniu" data-wa="Bună! Aș vrea să comand Cozonac cu nucă și cacao, din ediția de Crăciun BioCake.">Comandă</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <div class="product-art" aria-hidden="true">
+                            <svg viewBox="0 0 320 180">
+                                <rect width="320" height="180" fill="#FEE8F1"/>
+                                <ellipse cx="160" cy="128" rx="78" ry="28" fill="#E7C7A8"/>
+                                <ellipse cx="160" cy="118" rx="78" ry="28" fill="#F3D7B5"/>
+                                <path d="M96 112c10-22 28-36 64-36s54 14 64 36" fill="#F7E7C8"/>
+                                <g fill="#E07A3D">
+                                    <ellipse cx="128" cy="104" rx="14" ry="10" transform="rotate(-18 128 104)"/>
+                                    <ellipse cx="160" cy="96" rx="14" ry="10"/>
+                                    <ellipse cx="192" cy="104" rx="14" ry="10" transform="rotate(18 192 104)"/>
+                                    <ellipse cx="140" cy="122" rx="12" ry="8" transform="rotate(-8 140 122)"/>
+                                    <ellipse cx="176" cy="122" rx="12" ry="8" transform="rotate(8 176 122)"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="product-body">
+                            <p class="tag">Tartă</p>
+                            <h3>Tartă de portocale și miere</h3>
+                            <p>Blat fraged, cremă de portocale și miere. Se livrează întreagă, pentru masa de familie.</p>
+                            <p class="meta">8 porții · livrată întreagă</p>
+                            <div class="product-foot">
+                                <p class="price">128 <span>RON</span></p>
+                                <a class="btn-cta" href="#meniu" data-wa="Bună! Aș vrea să comand Tarta de portocale și miere, din ediția de Crăciun BioCake.">Comandă</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <div class="product-art" aria-hidden="true">
+                            <svg viewBox="0 0 320 180">
+                                <rect width="320" height="180" fill="#F5EDE8"/>
+                                <rect x="78" y="48" width="164" height="96" rx="16" fill="#FBF6F1" stroke="#E4D3C8"/>
+                                <circle cx="124" cy="96" r="26" fill="#E8C39A"/>
+                                <circle cx="168" cy="86" r="22" fill="#F0D2AE"/>
+                                <circle cx="196" cy="112" r="20" fill="#D9A87C"/>
+                                <path d="M112 90c6 4 10 4 16 0M158 80c5 3 8 3 12 0" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="product-body">
+                            <p class="tag">Fursecuri</p>
+                            <h3>Cutie de fursecuri de iarnă</h3>
+                            <p>Scorțișoară, curmale și unt. O cutie mică, de pus lângă cozonac sau de oferit.</p>
+                            <p class="meta">12 bucăți · cutie cadou</p>
+                            <div class="product-foot">
+                                <p class="price">74 <span>RON</span></p>
+                                <a class="btn-cta" href="#meniu" data-wa="Bună! Aș vrea să comand Cutia de fursecuri de iarnă, din ediția de Crăciun BioCake.">Comandă</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="how" id="comanda">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Fără plată online</p>
+                    <h2>Comanzi pe WhatsApp</h2>
+                    <p>În ediția asta nu intri pe site-ul mare și nu plătești cu cardul. Scrii, confirmăm, livrăm.</p>
+                </div>
+                <ol class="steps">
+                    <li>
+                        <span>1</span>
+                        <h3>Alegi produsul</h3>
+                        <p>Cozonac, tartă sau fursecuri. Poți cere și mai multe din același fel.</p>
+                    </li>
+                    <li>
+                        <span>2</span>
+                        <h3>Ne scrii</h3>
+                        <p>Pe WhatsApp spui cantitatea, data livrării, adresa și un număr de telefon.</p>
+                    </li>
+                    <li>
+                        <span>3</span>
+                        <h3>Plătești la ușă</h3>
+                        <p>Numerar sau transfer, când ajunge comanda. Între 22 și 24 decembrie.</p>
+                    </li>
+                </ol>
+                <p class="limit-note">Comenzile se închid pe <strong>20 decembrie</strong>. După data asta, cozonacul și restul ediției nu mai sunt disponibile.</p>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container contact-card">
+                <div>
+                    <p class="eyebrow">București și Ilfov</p>
+                    <h2>Spune-ne ce vrei pe masă</h2>
+                    <p>Mesajul pleacă deja completat. Mai adaugi cantitatea, ziua și adresa.</p>
+                </div>
+                <a class="btn-cta btn-cta-large" href="#contact" data-wa="Bună! Vreau să comand din ediția de Crăciun BioCake. Cantitate, dată și adresă:">Scrie pe WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <img src="images/logo.png" alt="" width="120" height="34">
+            <p>Ediție de Crăciun · prototip separat de biocake.ro</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
