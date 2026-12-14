@@ -64,10 +64,24 @@ p { color: var(--text-muted); }
 }
 
 .proto-bar {
-    background: var(--choco);
+    position: relative;
+    background: #8E2430;
     color: var(--vanilla);
     text-align: center;
-    padding: 10px 16px;
+    padding: 10px 16px 14px;
+}
+.proto-bar::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 6px;
+    background: repeating-linear-gradient(
+        -45deg,
+        #FAF6F1 0 6px,
+        #8E2430 6px 12px
+    );
 }
 .proto-bar p { color: var(--vanilla); font-size: 0.84rem; }
 .proto-bar strong { color: var(--white); }
