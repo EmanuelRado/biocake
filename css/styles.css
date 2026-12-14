@@ -340,9 +340,9 @@ h1 { font-size: clamp(2.3rem, 8vw, 4.4rem); letter-spacing: -0.02em; }
     width: var(--s);
     height: var(--s);
     border-radius: 50%;
-    background: #fff;
-    opacity: 0.85;
-    box-shadow: 0 0 8px rgba(255, 255, 255, 0.9);
+    background: var(--pink);
+    opacity: 0.8;
+    box-shadow: 0 0 8px rgba(252, 109, 159, 0.55);
     animation: fall var(--d) linear infinite;
     animation-delay: var(--delay);
 }
