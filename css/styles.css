@@ -217,12 +217,7 @@ h1 { font-size: clamp(2.3rem, 8vw, 4.4rem); letter-spacing: -0.02em; }
     border: 1px solid var(--border);
     overflow: hidden;
 }
-.plate-card svg { width: 100%; height: auto; display: block; }
-.plate-note {
-    padding: 0 18px 16px;
-    font-size: 0.78rem;
-    text-align: center;
-}
+.plate-card img { width: 100%; height: auto; display: block; aspect-ratio: 1 / 1; object-fit: cover; }
 .float-pill {
     position: absolute;
     background: var(--white);
@@ -234,7 +229,7 @@ h1 { font-size: clamp(2.3rem, 8vw, 4.4rem); letter-spacing: -0.02em; }
     box-shadow: var(--shadow-sm);
 }
 .float-pill-top { top: 16px; left: 16px; }
-.float-pill-bottom { right: 16px; bottom: 52px; color: var(--pink); }
+.float-pill-bottom { right: 16px; bottom: 16px; color: var(--pink); }
 
 .blob, .ornament { position: absolute; pointer-events: none; }
 .blob { border-radius: 50%; filter: blur(70px); }
@@ -269,7 +264,7 @@ h1 { font-size: clamp(2.3rem, 8vw, 4.4rem); letter-spacing: -0.02em; }
     display: flex;
     flex-direction: column;
 }
-.product-art svg { width: 100%; height: auto; display: block; }
+.product-art img { width: 100%; height: auto; display: block; aspect-ratio: 1 / 1; object-fit: cover; }
 .product-body { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .tag {
     color: var(--pink);
